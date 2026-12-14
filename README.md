@@ -35,7 +35,8 @@ The system uses Oracle SQL and PL/SQL to organise data, maintain database integr
 
 | File | Description |
 |---|---|
-| `blood_bank_management.sql` | SQL and PL/SQL implementation |
+| `blood_bank_management_clean.sql` | Cleaned SQL and PL/SQL implementation |
+| `blood_bank_management.sql` | Original SQL script (backup) |
 | `Blood_Bank_Management_System_Report (1).pdf` | Project report |
 | `Dbms_project.pdf` | Implementation screenshots and outputs |
 
